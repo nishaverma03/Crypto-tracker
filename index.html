@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CryptoPulse Pro</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header class="main-header">
+  <div class="logo">🚀 CryptoPulse Pro</div>
+  <div class="nav">
+    <button onclick="showHome()">Home</button>
+    <button onclick="showContact()">Contact</button>
+    <button onclick="showServices()">Services</button>
+    <button onclick="toggleMenu()">⋮</button>
+  </div>
+</header>
+
+<div id="menu" class="menu hidden">
+  <p onclick="showHome()">🏠 Home</p>
+  <p onclick="showContact()">📞 Contact</p>
+  <p onclick="showServices()">🛠 Services</p>
+  <p onclick="showMore()">⚙️ More</p>
+</div>
+
+<div id="home">
+
+<section class="hero">
+  <h1>Track Crypto Smarter</h1>
+  <p>Smart market insights & analytics</p>
+</section>
+
+<div class="top-bar">
+  <div class="search-box">
+    <input id="search" placeholder="Search crypto..." autocomplete="off">
+    <div id="suggestions"></div>
+  </div>
+
+  <select id="currency">
+    <option value="inr">🇮🇳 INR</option>
+    <option value="usd">🇺🇸 USD</option>
+    <option value="eur">🇪🇺 EUR</option>
+    <option value="gbp">🇬🇧 GBP</option>
+    <option value="jpy">🇯🇵 JPY</option>
+    <option value="aed">🇦🇪 AED</option>
+  </select>
+
+  <button id="themeToggle">🌙</button>
+</div>
+
+<section class="overview">
+  <div class="stat" id="stat1"></div>
+  <div class="stat" id="stat2"></div>
+  <div class="stat" id="stat3"></div>
+</section>
+
+<section class="block"><h2>🔥 Trending</h2><div id="trending"></div></section>
+<section class="block"><h2>⭐ Watchlist</h2><div id="watchlist"></div></section>
+<section class="block"><h2>🏆 Market Giants</h2><div id="giants"></div></section>
+<section class="block"><h2>🚀 Fast Movers</h2><div id="risers"></div></section>
+<section class="block"><h2>❄️ Falling Coins</h2><div id="fallers"></div></section>
+<section class="block"><h2>📊 All Coins</h2><div id="crypto-container"></div></section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>CryptoPulse</h3>
+      <p>Your smart crypto tracking platform.</p>
+    </div>
+    <div>
+      <h3>Quick Links</h3>
+      <a onclick="showHome()">Home</a>
+      <a onclick="showServices()">Services</a>
+      <a onclick="showContact()">Contact</a>
+    </div>
+    <div>
+      <h3>Follow Us</h3>
+      <a href="https://twitter.com" target="_blank">Twitter</a>
+      <a href="https://instagram.com" target="_blank">Instagram</a>
+      <a href="https://github.com" target="_blank">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<div id="contact" class="hidden">
+<h1>📞 Contact</h1>
+<p>Email: support@cryptopulse.com</p>
+<p>Phone: +91 90000 12345</p>
+</div>
+
+<div id="services" class="hidden">
+<h1>🛠 Services</h1>
+<ul>
+<li>Live Crypto Tracking</li>
+<li>Multi Currency Converter</li>
+<li>Market Analytics</li>
+<li>Price Alerts</li>
+<li>Portfolio Watchlist</li>
+</ul>
+</div>
+
+<div id="more" class="hidden">
+<h1>⚙️ More</h1>
+<p>Dark Mode</p>
+<p>Smart Search</p>
+</div>
+
+<div id="detail" class="hidden">
+<button onclick="goBack()">⬅ Back</button>
+<div id="coinDetail"></div>
+<canvas id="chart"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
